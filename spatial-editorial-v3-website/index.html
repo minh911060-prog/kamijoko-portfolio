@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090a0d">
+  <title>Spatial Editorial — Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Used only when you add a .glb/.gltf model. Internet is needed for this component. -->
+  <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <a class="brand" href="#top">KAMIJOKO <span>/</span> SHOWCASE</a>
+    <div class="nav-links"><a href="#works">Projects</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+    <span class="status"><i></i> Available for opportunities</span>
+  </nav>
+
+  <header class="hero" id="top">
+
+  <div class="hero-sculpture" aria-hidden="true">
+    <img src="assets/images/images/element.png" alt="">
+  </div>
+
+  <p class="eyebrow">Spatial environment · 3D visual experiments · 2026</p>
+
+  <h1>SPACE<br>IN <em>FORM.</em></h1>
+
+  <div class="hero-bottom">
+    <p>Exploring space, atmosphere and form through 3D and environmental design.
+    <p class="hero-note">INDEPENDENT PRACTICE<br>BASED IN VIETNAM ↗</p>
+  </div>
+
+  </header>
+
+  <main id="works">
+    <section class="work-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">01 / ENVIRONMENT</p><h2>Spatial studies<span>.</span></h2></div>
+        <p class="section-count">03 PROJECTS</p>
+      </div>
+      <div class="project-grid" id="spatial-grid"></div>
+    </section>
+
+    <section class="work-section">
+      <div class="section-heading">
+        <div><p class="eyebrow">02 / MOTION & GRAPHIC FORM</p><h2>3D visual experiments<span>.</span></h2></div>
+        <p class="section-count">03 PROJECTS</p>
+      </div>
+      <div class="project-grid" id="experiments-grid"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <p class="eyebrow">03 / ABOUT & APPROACH</p>
+      <div class="about-grid">
+        <h2>Design begins<br>with <em>attention.</em></h2>
+        <div>
+          <p class="about-copy">I’m a Junior Artist with a growing interest in 3D visualisation and environmental design. I’m passionate about exploring the relationship between visual storytelling, spatial experiences, and digital environments.</p>
+          <p class="muted">Through each project, I enjoy experimenting with forms, materials, lighting, and composition while continuously learning and developing my creative approach. I’m always curious to explore new techniques, challenge myself, and bring ideas to life through 3D.</p>
+          <div class="tags"><span>Environmental research</span><span>Spatial design</span><span>3D / CGI</span><span>Visual communication</span></div>
+        </div>
+      </div>
+    </section>
+  </main>
+<footer id="contact">
+  <div class="contact-heading">
+    <p class="eyebrow">04 / GET IN TOUCH</p>
+    <h2>Let's connect<br>and make something <em>cool.</em></h2>
+    <p class="contact-intro">
+      Have an idea, a project, or just want to say hi?
+      Feel free to reach out.
+    </p>
+  </div>
+
+ 
+<div class="contact-links">
+<<a href="mailto:minh911060@gmail.com" class="social-icon" aria-label="Email">
+  <svg viewBox="0 0 24 24">
+    <rect x="3" y="5" width="18" height="14" rx="2"/>
+    <path d="m3 7 9 7 9-7"/>
+  </svg>
+</a>
+
+  <a href="https://www.instagram.com/kamijoko/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Instagram">
+    <svg viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+      <circle cx="17.5" cy="6.5" r="1"/>
+    </svg>
+  </a>
+
+  <a href="https://www.threads.net/@kamijoko" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Threads">
+    <svg viewBox="0 0 24 24">
+      <path d="M19.2 8.5c-.8-3.5-3.2-5.4-6.8-5.4-4.6 0-7.5 3.2-7.5 8.7 0 5.2 2.6 9 7.4 9 3.8 0 6.2-2 6.2-5.1 0-2.8-2-4.5-5-4.5-2.1 0-3.5 1-3.5 2.7 0 1.3.9 2.2 2.3 2.2 1.8 0 3.1-1.4 3.1-3.5 0-2.8-1.5-4.8-4.1-5.6"/>
+    </svg>
+  </a>
+</div>
+
+</footer>
+
+  <dialog class="project-dialog" id="project-dialog">
+    <button class="close-dialog" aria-label="Close project detail">CLOSE ×</button>
+    <p class="eyebrow" id="dialog-category"></p>
+    <h2 id="dialog-title"></h2>
+    <p class="dialog-intro" id="dialog-intro"></p>
+    <div class="dialog-meta" id="dialog-meta"></div>
+    <div class="detail-media" id="dialog-media"></div>
+    <div class="case-sections" id="dialog-sections"></div>
+  </dialog>
+
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
